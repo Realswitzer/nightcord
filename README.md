@@ -2,7 +2,7 @@
 
 my bug fix never got merged
 
-kept as a remnant of history, check HEAD~3 for mostly up to date src before user vanished entirely (deleted? whether voluntarily or banned, unsure)
+kept as a remnant of history, check HEAD~5 for mostly up to date src before user vanished entirely (deleted? whether voluntarily or banned, unsure)
 
 as i write this it was deleted about 10 minutes ago
 
